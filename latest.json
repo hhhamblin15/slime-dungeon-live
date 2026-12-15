@@ -1,5 +1,5 @@
 {
-    "version": "0.2.03",
-    "url": "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.2.03/SlimeDungeon-0.2.03.zip",
-    "notes": "Steer a dodge while it plays. A closer cursor makes it shorter. Updates show hopping slimes left to right. After restart, What's new lists the changes."
+    "version": "0.2.04",
+    "url": "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.2.04/SlimeDungeon-0.2.04.zip",
+    "notes": "Dungeon floors pick one of ten stone patterns each floor. South gates match the other gothic doors. Entry south walls keep card brick while they fade."
 }

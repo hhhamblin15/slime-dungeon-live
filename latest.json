@@ -1,5 +1,5 @@
 {
-    "version": "0.2.04",
-    "url": "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.2.04/SlimeDungeon-0.2.04.zip",
-    "notes": "Dungeon floors pick one of ten stone patterns each floor. South gates match the other gothic doors. Entry south walls keep card brick while they fade."
+    "version": "0.2.05",
+    "url": "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.2.05/SlimeDungeon-0.2.05.zip",
+    "notes": "The lakeside is now one of thirteen worlds, each with its own sky, weather, and landmarks. Character create shows that world and stands on its saved spawn, and a new game keeps the world you just saw. Those worlds add gardens, mushroom forests, keeps, docks, and night skies. Rain and stars stay outside the dungeon. The castle is card masonry again, south portals stay see-through, and the entry cobble no longer shows wood in the gaps. The first launch of this version stores art and shaders so the next boot skips that hitch. A new dungeon floor waits until you take a step before combat starts."
 }

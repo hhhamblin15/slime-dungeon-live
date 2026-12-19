@@ -1,5 +1,5 @@
 {
-    "version": "0.2.05",
-    "url": "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.2.05/SlimeDungeon-0.2.05.zip",
-    "notes": "The lakeside is now one of thirteen worlds, each with its own sky, weather, and landmarks. Character create shows that world and stands on its saved spawn, and a new game keeps the world you just saw. Those worlds add gardens, mushroom forests, keeps, docks, and night skies. Rain and stars stay outside the dungeon. The castle is card masonry again, south portals stay see-through, and the entry cobble no longer shows wood in the gaps. The first launch of this version stores art and shaders so the next boot skips that hitch. A new dungeon floor waits until you take a step before combat starts."
+    "version": "0.2.06",
+    "url": "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.2.06/SlimeDungeon-0.2.06.zip",
+    "notes": "The player build now draws the lakeside ground and sky, and it ships the character-create spawns. The lakeside is one of thirteen worlds, each with its own sky, weather, and landmarks. Character create shows that world and stands on its saved spawn, and a new game keeps the world you just saw. Those worlds add gardens, mushroom forests, keeps, docks, and night skies. Rain stays outside the dungeon. The castle is card masonry again, south portals stay see-through, and the entry cobble keeps its moss. The first launch stores art and shaders, and a new dungeon floor waits until you take a step."
 }

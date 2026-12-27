@@ -1,5 +1,5 @@
 {
-    "version": "0.2.07",
-    "url": "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.2.07/SlimeDungeon-0.2.07.zip",
-    "notes": "Tutorial slime goo drops at the start, and the low-health warning waits until half health. Interactable dialogue speaks with offline Kokoro and Piper voices built into the game. Voices load in the background, and prepared lines start speaking with the text. Dungeon south portals no longer show a black box behind the gate. The Tab map is smaller, shows walls only, stays one size, and keeps each floor's discovery. Mining XP multiplies by the ore received, so a larger common drop pays more."
+  "version": "0.3.0",
+  "url": "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.3.0/SlimeDungeon-0.3.0.zip",
+  "notes": "Version 0.3.0."
 }

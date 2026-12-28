@@ -1,5 +1,6 @@
 {
-    "version": "0.3.02",
-    "url": "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.3.02/SlimeDungeon-0.3.02.zip",
-    "notes": "Dungeon stones highlight black unless a 4-piece rarity VFX is on."
+    "version":  "0.3.2.1",
+    "releaseVersion":  "0.3.1",
+    "url":  "https://github.com/hhhamblin15/slime-dungeon-live/releases/download/v0.3.1/SlimeDungeon-0.3.1.zip",
+    "notes":  "Smoother loading with fewer hitches, character loading silhouettes, background autosaves, and a fix for spawning under the overworld map."
 }
